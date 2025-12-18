@@ -5,7 +5,7 @@
 ---
 
 ### 💫 Tentang Saya
-- 🔭 Saya saat ini adalah mahasiswa teknik informatika di UIN Sunan Gunung Djati Bandung**
+- 🔭 Saya saat ini adalah mahasiswa teknik informatika di UIN Sunan Gunung Djati Bandung
 - 🌱 Saya sedang mendalami Frontend-developer dan Machine Learning
 - 📫 Cara menghubungi saya: **fikrimuhamadzael@gmail.com**
 
@@ -20,8 +20,8 @@
 
 ### 📊 Statistik GitHub
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=USERNAME_ANDA&show_icons=true&theme=radical" alt="Statistik GitHub" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME_ANDA&layout=compact&theme=radical" alt="Bahasa Terbanyak" />
+  <img src="https://github-readme-stats.vercel.app/api?username=MFikriZaelani&show_icons=true&theme=radical" alt="Statistik GitHub" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MFikriZaelani&layout=compact&theme=radical" alt="Bahasa Terbanyak" />
 </p>
 
 ---
